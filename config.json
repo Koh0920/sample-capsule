@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "services": {
+    "main": {
+      "executable": "run.sh",
+      "args": [],
+      "cwd": "source"
+    }
+  },
+  "sandbox": {
+    "enabled": true,
+    "network": {
+      "enabled": true,
+      "enforcement": "best_effort"
+    }
+  },
+  "metadata": {
+    "name": "sample-capsule",
+    "version": "0.1.0",
+    "generated_by": "capsule-cli v0.1.0",
+    "source_manifest": "sha256:71d284e2967000bdf41cf7ff1c043218e9c728778754a6eb6f5bc3ff38590071"
+  }
+}
