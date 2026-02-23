@@ -1,11 +1,12 @@
 schema_version = "0.2"
 name = "sample-capsule"
-version = "0.1.1"
+version = "0.1.3"
 description = "A minimal hello-world HTML capsule app"
 type = "app"
 default_target = "static"
 
 [targets.static]
 runtime = "web"
+driver = "browser_static"
 public = ["index.html"]
 entrypoint = "index.html"
