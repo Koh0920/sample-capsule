@@ -1,6 +1,6 @@
 schema_version = "0.2"
 name = "sample-capsule"
-version = "0.1.4"
+version = "0.1.5"
 description = "A minimal hello-world HTML capsule app"
 type = "app"
 default_target = "static"
