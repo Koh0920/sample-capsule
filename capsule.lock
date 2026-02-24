@@ -2,6 +2,6 @@ version = "1"
 
 [meta]
 created_at = "2026-02-24T00:00:00Z"
-manifest_hash = "sha256:ac1544bb8541cea5f769e9a13fdf1ce71fa961786b31f16c34fcdd8cc03446d3"
+manifest_hash = "sha256:30bcae8428700f16a93bdd277ebeab24425e0f58c1ed48120b3a167e84a616f0"
 
 [targets]
